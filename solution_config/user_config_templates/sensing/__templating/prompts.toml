@@ -70,6 +70,10 @@
   prompt = "What chip select pin is the MAX31865 connected to? (0 or 1)"
 
 
+[Q.mqtt_broker]
+  type = "text"
+  prompt = "Which MQTT broker should the current sensing module send the data to?"
+
 
 [[OUT.module_config_file.map]]
   criteria = "sensor_type=rtd & rtd_amplifier=sequent"
@@ -110,6 +114,9 @@
 [OUT.ic_sensor_value]
   var = "ic_sensor"
 
+
+[OUT.mqtt_broker]
+  var = "mqtt_broker"
 
 # Note: The following lines are examples of how to reference the answers in the user configuration template.
 # For example, in user_config.toml, you can use {{machine_name}} to insert the machine name provided by the user.

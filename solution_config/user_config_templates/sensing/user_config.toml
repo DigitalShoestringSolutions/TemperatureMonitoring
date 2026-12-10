@@ -17,3 +17,8 @@ device.input_device.config.channel = {{channel_ic_value}} # DS18B20 acceptable c
 {% if sensor_type_value == "rtd" and rtd_amplifier_value == "max31865" %}
 interface.spi0.config.device = {{spi_chip_select_value}} # The MAX31865 only supports a single RTD, but multiple chips could be used on the same SPI bus. 0 or 1.
 {% endif %}
+
+
+
+mqtt.broker = "{{mqtt_broker}}"
+
